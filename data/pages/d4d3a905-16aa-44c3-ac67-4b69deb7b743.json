@@ -1,0 +1,140 @@
+{
+  "content": [
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Examples!!",
+          "textSize": "heading-one"
+        }
+      ]
+    },
+    {
+      "type": "iframe",
+      "url": "https://www.youtube.com/embed/eXxSpl4FrXo?si=6lOePQg0yLypWGzt",
+      "title": "YouTube video player",
+      "height": 315,
+      "allowFullscreen": true,
+      "children": [
+        {
+          "text": ""
+        }
+      ],
+      "embedTitle": "Symphony",
+      "description": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "iframe",
+      "url": "https://www.openstreetmap.org/export/embed.html?bbox=-82.45,23.08,-82.30,23.17&layer=mapnik",
+      "title": "Embedded content",
+      "allowFullscreen": false,
+      "children": [
+        {
+          "text": ""
+        }
+      ],
+      "embedTitle": "OpenStreetMap",
+      "description": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": ""
+            }
+          ]
+        }
+      ],
+      "height": 450
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "iframe",
+      "title": "Embedded content",
+      "height": 500,
+      "allowFullscreen": false,
+      "children": [
+        {
+          "text": ""
+        }
+      ],
+      "url": "https://maps.google.com/maps?q=Havana,Cuba&output=embed",
+      "embedTitle": "Google Map",
+      "description": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "title": "Testing Cool shit",
+  "autogenerate": {
+    "enabled": false,
+    "type": "custom"
+  },
+  "slug": "testing-cool-shit",
+  "created_at": "2026-12-07T17:24:47.066Z",
+  "created_by": "jackDeVry",
+  "updated_at": "2026-12-07T17:24:47.066Z",
+  "updated_by": "jackDeVry"
+}
